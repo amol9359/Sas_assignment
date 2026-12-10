@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-10T04:06:54.371199Z",
+  "_captured_run_id": "r_bc82161025de4a8d9dfc69e969bcec1b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: There were 24 observations read from the data set SASHELP.HEART.",
+    "NOTE: The data set WORK.REPORT has 24 observations and 15 variables.",
+    "NOTE: There were 7 observations read from the data set SASHELP.HEART.",
+    "NOTE: The data set WORK.REPORT_2 has 7 observations and 17 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

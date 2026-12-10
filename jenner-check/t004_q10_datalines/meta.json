@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_q10_datalines",
+  "source_file": "Assignment 1 .sas",
+  "source_blob_sha": "15157aa76175e766801f4b997d206fc5c1c62d38",
+  "source_commit": "7887c04a5fdc61689be9a3f11363bdf40fb4dcb3",
+  "notes": "Ex.10: one-row DATALINES step (Name, Age, birthday); script unmodified."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_heart_report_subsets",
+  "source_file": "Assignment 2 (1).sas",
+  "source_blob_sha": "be0a54976a2e95d5e1b77fc55c35ebb675da2289",
+  "source_commit": "7887c04a5fdc61689be9a3f11363bdf40fb4dcb3",
+  "notes": "Exercise 2: drop/where subsets of sashelp.heart (report, report_2) and PROC PRINT; script unmodified."
+}

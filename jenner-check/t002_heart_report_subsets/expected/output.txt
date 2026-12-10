@@ -1,0 +1,25 @@
+                                                   The Jenner System             04:06 Thursday, December 10, 2026     1
+
+                                                                                                                S
+                                                                                                  W             m
+                                                                                                  e             o
+                                                                         C      C                 i             k
+                   D              A         A                         A  h      h                 g             i
+                   e              g         g           D             g  o      o        B        h             n
+                   a              e         e           i  S          e  l      l        P        t             g
+                   t              C         A           a  y       S  A  e      _        _        _             _
+   S               h              H         t   H   W   s  s       m  t  s      S        S        S             S
+   t               C              D         S   e   e   t  t       o  D  t      t        t        t             t
+   a               a              d         t   i   i   o  o       k  e  e      a        a        a             a
+O  t               u              i   S     a   g   g   l  l   M   i  a  r      t        t        t             t
+b  u               s              a   e     r   h   h   i  i   R   n  t  o      u        u        u             u
+s  s               e              g   x     t   t   t   c  c   W   g  h  l      s        s        s             s
+
+1 Dead Cancer                     . Female 52 64.0 155 84 140 122 15 68 245 Borderline High   Overweight Moderate (6-15)
+2 Dead Coronary Heart Disease    52 Female 46 61.0 165 90 150 130 10 65 260 High       High   Overweight Moderate (6-15)
+3 Dead Cancer                     . Female 56 62.0 150 80 136 120 20 69 250 Borderline Normal Overweight Heavy (16-25)
+4 Dead Other                      . Female 60 61.5 160 88 146 128  0 67 235 Borderline High   Overweight Non-smoker
+5 Dead Cerebral Vascular Disease  . Female 54 62.5 158 92 156 127 10 72 265 High       High   Overweight Moderate (6-15)
+6 Dead Other                      . Female 59 61.0 155 86 144 126 15 76 242 Borderline High   Overweight Moderate (6-15)
+7 Dead Cancer                     . Female 55 62.0 148 82 136 122 20 70 252 High       Normal Overweight Heavy (16-25)
+
