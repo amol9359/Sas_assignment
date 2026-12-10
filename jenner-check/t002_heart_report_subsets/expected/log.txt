@@ -1,0 +1,42 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data report;
+5          	set sashelp.heart;
+6          	drop AgeCHDdiag MRW;
+7          	where AgeAtStart>=45;
+8          run;
+
+NOTE: There were 24 observations read from the data set SASHELP.HEART.
+      WHERE AgeAtStart>=45;
+NOTE: The data set WORK.REPORT has 24 observations and 15 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+9
+10         Data report_2;
+11         	set sashelp.heart;
+12         	where Sex="Female" and AgeAtStart>=45;
+13         run;
+
+NOTE: There were 7 observations read from the data set SASHELP.HEART.
+      WHERE (Sex='Female') and (AgeAtStart>=45);
+NOTE: The data set WORK.REPORT_2 has 7 observations and 17 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+14
+15         proc print data=report_2;
+16         run;
+
+NOTE: There were 7 observations read from the data set WORK.REPORT_2.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
